@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+  <div class="sidebar">
+    <h2>Chats</h2>
+    <input type="text" placeholder="Search..." class="search">
+
+    <div class="user active">
+      <img src="https://i.pravatar.cc/40?img=1">
+      <div>
+        <h4>Sarah</h4>
+        <p>Sounds great, let's do it 👍</p>
+      </div>
+    </div>
+
+    <div class="user">
+      <img src="https://i.pravatar.cc/40?img=2">
+      <div>
+        <h4>John Doe</h4>
+        <p>I'll send them over</p>
+      </div>
+    </div>
+
+    <div class="user">
+      <img src="https://i.pravatar.cc/40?img=3">
+      <div>
+        <h4>Alice</h4>
+        <p>Thanks for the update!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-window">
+
+    <div class="chat-header">
+      <img src="https://i.pravatar.cc/40?img=1">
+      <div>
+        <h3>Sarah</h3>
+        <span>Online</span>
+      </div>
+    </div>
+
+    <div class="chat-body">
+      <div class="message sent">
+        Hi Sarah, are we still on for our meeting tomorrow?
+        <span>10:30 AM</span>
+      </div>
+
+      <div class="message received">
+        Yes, we're still on! Looking forward to it 🙂
+        <span>10:32 AM</span>
+      </div>
+
+      <div class="message sent">
+        Sounds great, let’s do it 👍
+        <span>10:35 AM</span>
+      </div>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" placeholder="Type a message...">
+      <button>Send</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
